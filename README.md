@@ -14,7 +14,7 @@ Skill dla Claude, który pomaga pisać polskie pisma procesowe w sprawach cywiln
 
 Do tego zasady formalne (koszty z opłatą skarbową, dowody z oznaczeniem faktów, odniesienie do każdego twierdzenia przeciwnika, wyraźne zarzuty) oraz ściąga terminów i opłat.
 
-Pismo zawsze trzeba przeczytać i sprawdzić przed złożeniem. To narzędzie pomocnicze, nie porada prawna w konkretnej sprawie.
+**Ważne:** korzystanie ze skilla nie zastępuje porady prawnej. To narzędzie pomocnicze, a pismo przygotowane z jego pomocą zawsze trzeba przeczytać i sprawdzić przed złożeniem. Autor zaleca, aby w konkretnej sprawie skontaktować się z radcą prawnym lub adwokatem, zwłaszcza gdy sprawa jest skomplikowana, wartość jest wysoka albo termin jest bliski.
 
 ## Instalacja
 
