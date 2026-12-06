@@ -1,7 +1,7 @@
 # Pozew o zapłatę
 
 ```
-[Miejscowość], [data]
+[Miasto], [dd-mm-rrrr]
 
 [Sąd Rejonowy / Okręgowy w ...]
 [... Wydział Cywilny / Gospodarczy]

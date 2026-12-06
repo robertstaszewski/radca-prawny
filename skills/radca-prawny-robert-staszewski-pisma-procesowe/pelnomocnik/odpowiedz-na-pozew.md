@@ -1,7 +1,7 @@
 # Odpowiedź na pozew
 
 ```
-[Miejscowość], [data]
+[Miasto], [dd-mm-rrrr]
 
 [Sąd ...], [Wydział ...]
 [adres sądu]

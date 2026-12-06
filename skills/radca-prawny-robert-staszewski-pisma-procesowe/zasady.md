@@ -1,12 +1,12 @@
 # Zasady formalne pism procesowych (stan prawny: listopad 2026)
 
-Te zasady stosuj zawsze, także gdy użytkownik ma własny wzór (wtedy jego wzór decyduje o stylu i układzie, a te zasady uzupełniają brakujące elementy obowiązkowe). Dotyczą przede wszystkim pism pełnomocnika; dla strony bez pełnomocnika patrz różnice w SKILL.md.
+Te zasady stosuj zawsze, także gdy użytkownik ma własny wzór (wtedy jego wzór decyduje o stylu i układzie, a te zasady uzupełniają brakujące elementy obowiązkowe). Dotyczą pism pełnomocnika zawodowego.
 
 ## 1. Nagłówek (kolejność)
-1. Miejscowość i data.
+1. Miasto i data w formacie dd-mm-rrrr, np. „Warszawa, 06-12-2026”. Miasto z danych kancelarii lub urzędu.
 2. Sąd (organ): nazwa, wydział, adres. Przy środku zaskarżenia: „za pośrednictwem” sądu (organu), który wydał orzeczenie.
 3. Sygnatura akt (w pismach w toku sprawy obowiązkowo).
-4. Strony: pełna nazwa lub imię i nazwisko, adres (art. 126 § 2 pkt 1 k.p.c.). W pierwszym piśmie obowiązkowo PESEL lub NIP powoda będącego osobą fizyczną, a numer KRS (albo innego rejestru lub NIP) powoda niebędącego osobą fizyczną (art. 126 § 2 pkt 2 i 3 k.p.c.); identyfikatory pozwanego, jeśli znane. Adres e-mail pełnomocnika podawaj zawsze: jest potrzebny do posiedzenia zdalnego (art. 151 § 3 k.p.c.) i do kontaktu z sądem. Dawny obowiązek z art. 458(3) k.p.c. (sprawy gospodarcze) uchylono; w aktualnym k.p.c. nie ma ogólnego obowiązku podawania e-maila w piśmie [SPRAWDŹ inne źródła obowiązku dla pełnomocników, np. adres do doręczeń elektronicznych]. Pełnomocnik: imię i nazwisko, tytuł (radca prawny / adwokat), adres kancelarii do doręczeń, e-mail.
+4. Strony: pełna nazwa lub imię i nazwisko, adres (art. 126 § 2 pkt 1 k.p.c.). W pierwszym piśmie obowiązkowo PESEL lub NIP powoda będącego osobą fizyczną, a numer KRS (albo innego rejestru lub NIP) powoda niebędącego osobą fizyczną (art. 126 § 2 pkt 2 i 3 k.p.c.); identyfikatory pozwanego, jeśli znane. Adres e-mail pełnomocnika podawaj zawsze: jest potrzebny do posiedzenia zdalnego (art. 151 § 3 k.p.c.) i do kontaktu z sądem. Pełnomocnik: imię i nazwisko, tytuł (radca prawny / adwokat), adres kancelarii do doręczeń, e-mail.
 5. W pismach wszczynających i środkach zaskarżenia: wartość przedmiotu sporu (zaskarżenia), cyfrą; przy większych kwotach także słownie.
 6. Opłata sądowa: kwota i sposób uiszczenia; przy pozwie po EPU: z zaliczeniem opłaty z EPU.
 7. Tytuł pisma wersalikami, z trybem (np. „POZEW O ZAPŁATĘ w postępowaniu upominawczym”).
@@ -38,7 +38,7 @@ Te zasady stosuj zawsze, także gdy użytkownik ma własny wzór (wtedy jego wz�
 - wniosek o wysłuchanie strony na rozprawie, gdy strona nie chce rozpoznania sprawy na posiedzeniu niejawnym (art. 148(1) § 3 k.p.c.); skuteczny tylko w PIERWSZYM piśmie procesowym strony;
 - powód: wniosek o przeprowadzenie posiedzenia przygotowawczego bez jego udziału (art. 205(5) § 4 k.p.c.; wniosek nieodwołalny, plan rozprawy sporządza się wtedy bez powoda). Pozwany takiego uprawnienia nie ma; strona nie może wnosić o „niewyznaczanie” posiedzenia, to decyzja przewodniczącego;
 - wydanie wyroku zaocznego, jeżeli pozwany w wyznaczonym terminie nie złoży odpowiedzi na pozew (art. 339 § 1 k.p.c.);
-- przeprowadzenie posiedzenia zdalnie (art. 151 § 2 i 3 k.p.c.), z adresem e-mail; ustawowy termin na wniosek to 7 dni od doręczenia zawiadomienia albo wezwania na posiedzenie, więc wniosek zgłoszony w pozwie warto ponowić po otrzymaniu wezwania; osobny wzór: posiedzenie-zdalne.md;
+- przeprowadzenie posiedzenia zdalnie (art. 151 § 2 i 3 k.p.c.), z adresem e-mail; ustawowy termin na wniosek to 7 dni od doręczenia zawiadomienia albo wezwania na posiedzenie, więc wniosek zgłoszony w pozwie warto ponowić po otrzymaniu wezwania; ponowiony wniosek to krótkie pismo z sygnaturą, datą posiedzenia, wnioskiem o udział zdalny i adresem e-mail;
 - zobowiązanie strony przeciwnej lub osoby trzeciej do przedłożenia dokumentu (art. 248 k.p.c.), np. rejestru VAT na okoliczność zaksięgowania faktury;
 - doręczenie stronie prawomocnego orzeczenia z klauzulą wykonalności.
 
