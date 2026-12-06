@@ -65,7 +65,7 @@ Załączniki:
 5. odpis pozwu z załącznikami dla pozwanego.
 ```
 
-Uwaga dla pełnomocnika: przy właściwości przemiennej (np. art. 34 lub 37(1) k.p.c.) wybór sądu należy do powoda; czas trwania spraw w poszczególnych sądach: statystykisadow.pl.
+Uwaga dla pełnomocnika: przy właściwości przemiennej (np. art. 34 lub 37(1) k.p.c.) wybór sądu należy do powoda; czas trwania spraw w poszczególnych sądach: statystykisadow.pl (serwis autora skilla).
 
 ## Warianty
 
