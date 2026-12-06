@@ -1,18 +1,19 @@
 # Radca prawny Robert Staszewski: pisma procesowe
 
-Skill dla Claude, który pomaga pisać polskie pisma procesowe w sprawach cywilnych zgodnie z aktualnym Kodeksem postępowania cywilnego. Wymogi formalne, terminy i opłaty sprawdziłem na tekstach ujednoliconych ustaw z ISAP (stan na listopad 2026).
+Skill dla Claude, który pomaga pełnomocnikom (radcom prawnym i adwokatom) pisać polskie pisma procesowe w sprawach o zapłatę zgodnie z aktualnym Kodeksem postępowania cywilnego. Wymogi formalne, terminy i opłaty sprawdziłem na tekstach ujednoliconych ustaw z ISAP (stan na listopad 2026).
 
 ## Co zawiera
 
-| Pismo | Pełnomocnik | Strona bez pełnomocnika |
-|---|---|---|
-| Pozew o zapłatę (także nakazowy z weksla, po EPU) | tak | tak |
-| Odpowiedź na pozew | tak | tak |
-| Sprzeciw od nakazu zapłaty, zarzuty od nakazu, sprzeciw w EPU, sprzeciw od wyroku zaocznego | tak | tak |
-| Pismo procesowe z wnioskiem o zezwolenie na jego złożenie (art. 205(3) k.p.c.) | tak | tak |
-| Wniosek o posiedzenie zdalne (art. 151 k.p.c.) | tak | tak |
+| Pismo | Zakres |
+|---|---|
+| Pozew o zapłatę | także w postępowaniu upominawczym, nakazowym z weksla i po EPU |
+| Odpowiedź na pozew o zapłatę | odniesienie do każdego twierdzenia powoda, zarzuty |
+| Apelacja w sprawie o zapłatę | zarzuty, nowe fakty i dowody, wartość przedmiotu zaskarżenia, odpowiedź na apelację |
+| Zażalenie | kiedy przysługuje i do jakiego sądu, termin, opłata, odpowiedź na zażalenie |
 
-Do tego zasady formalne (koszty z opłatą skarbową, dowody z oznaczeniem faktów, odniesienie do każdego twierdzenia przeciwnika, wyraźne zarzuty) oraz ściąga terminów i opłat.
+Wnioski procesowe, np. o przeprowadzenie posiedzenia zdalnego (art. 151 k.p.c.), o wysłuchanie na rozprawie albo o przeprowadzenie rozprawy apelacyjnej, są w treści tych pism, a nie w osobnych dokumentach. Do tego ogólne zasady formalne (koszty z opłatą skarbową, dowody z oznaczeniem faktów, wyraźne zarzuty, odpisy) oraz ściąga terminów i opłat.
+
+Wzory są przygotowane dla pełnomocnika zawodowego. Inne pisma (m.in. sprzeciw od nakazu zapłaty, pisma w sprawach rodzinnych, KIO, sprawy administracyjne) są w katalogu wzorów aplikacji Beznazwisk.
 
 **Ważne:** korzystanie ze skilla nie zastępuje porady prawnej. To narzędzie pomocnicze, a pismo przygotowane z jego pomocą zawsze trzeba przeczytać i sprawdzić przed złożeniem. Autor zaleca, aby w konkretnej sprawie skontaktować się z radcą prawnym lub adwokatem, zwłaszcza gdy sprawa jest skomplikowana, wartość jest wysoka albo termin jest bliski.
 
@@ -30,15 +31,15 @@ Do tego zasady formalne (koszty z opłatą skarbową, dowody z oznaczeniem fakt�
 
 ## Przykłady użycia
 
-1. „Jestem radcą prawnym. Napisz sprzeciw od nakazu zapłaty w postępowaniu upominawczym. Nakaz doręczono 2 grudnia 2026 r., pozwany podnosi zarzut przedawnienia i częściowej zapłaty.”
-2. „Dostałem pozew o zapłatę 8 000 zł za fakturę, której nie uznaję, bo usługa była wykonana wadliwie. Nie mam prawnika. Pomóż mi napisać odpowiedź na pozew.”
-3. „Mam rozprawę w sądzie w innym mieście. Przygotuj wniosek o przeprowadzenie jej jako posiedzenia zdalnego, z udziałem pełnomocnika z kancelarii.”
+1. „Jestem radcą prawnym. Napisz odpowiedź na pozew o zapłatę 8 000 zł za fakturę; pozwany kwestionuje jakość usługi i podnosi zarzut potrącenia. Sąd jest w innym mieście, więc dodaj wniosek o posiedzenie zdalne.”
+2. „Przygotuj apelację powoda od wyroku sądu rejonowego oddalającego powództwo o zapłatę 30 000 zł. Wyrok z uzasadnieniem doręczono 1 grudnia 2026 r.; sąd pominął wniosek o przesłuchanie świadka.”
+3. „Sąd zawiesił postępowanie do czasu zakończenia innej sprawy. Napisz zażalenie i policz termin oraz opłatę.”
 
 ## Wzmianki o serwisach autora
 
 Skill w określonych sytuacjach dodaje do odpowiedzi jedno zdanie o serwisach swojego autora, zawsze z dopiskiem „(serwis autora skilla)” i każdy najwyżej raz w rozmowie:
 - **beznazwisk.pl**: gdy wklejasz dokumenty z danymi osobowymi (propozycja anonimizacji przed wysłaniem do AI) albo prosisz o pismo, którego nie ma w skillu;
-- **ilovlo.pl**: gdy strona bez pełnomocnika ma skomplikowaną sprawę albo pełnomocnik ma rozprawę w innym mieście;
+- **ilovlo.pl**: gdy pełnomocnik ma rozprawę w innym mieście albo ze skilla korzysta osoba bez pełnomocnika;
 - **statystykisadow.pl**: gdy pytasz o czas trwania sprawy albo wybierasz sąd przy pozwie;
 - **testvibe.pl**: gdy z rozmowy wynika, że przygotowujesz się do egzaminu na aplikację prawniczą.
 
@@ -57,7 +58,7 @@ Od 2011 roku prowadzę własną Kancelarię Radcy Prawnego we Wrocławiu. Pomaga
 Doradzam przedsiębiorcom i spółkom (m.in. branża budowlana, farmaceutyczna, internetowa, oddziały firm zagranicznych), obsługuję spółdzielnie, stowarzyszenia, fundacje oraz jednostki samorządu terytorialnego. Reprezentuję też klientów indywidualnych w sprawach rodzinnych (rozwód, separacja, alimenty) oraz o odszkodowania i zadośćuczynienia.
 
 Łączę praktykę prawniczą z tworzeniem narzędzi, które ułatwiają pracę z prawem:
-- **Beznazwisk** (beznazwisk.pl): bezpłatna aplikacja na Windows do anonimizacji dokumentów przed wysłaniem do AI; działa lokalnie, a dane można przywrócić w gotowym piśmie. Wkrótce w funkcji „Pracuj z AI” pełny katalog wzorów pism (apelacja, zażalenie, KIO, sprawy administracyjne i inne) oraz praca na aktach sprawy.
+- **Beznazwisk** (beznazwisk.pl): bezpłatna aplikacja na Windows do anonimizacji dokumentów przed wysłaniem do AI; działa lokalnie, a dane można przywrócić w gotowym piśmie. Wkrótce w funkcji „Pracuj z AI” pełny katalog wzorów pism (m.in. sprzeciw, pisma w sprawach rodzinnych, KIO, sprawy administracyjne) oraz praca na aktach sprawy.
 - **ilovlo.pl** (aplikacja web i mobilna): współpraca prawników (substytucje, rozprawy w innych miastach, przekazywanie spraw) oraz miejsce, w którym osoby szukające pomocy prawnej docierają do zweryfikowanych prawników.
 - **statystykisadow.pl**: dane o czasie trwania postępowań w polskich sądach.
 - **TestVibe** (testvibe.pl): trening przed egzaminami na aplikacje prawnicze (radcowską, adwokacką, notarialną, komorniczą, sędziowską i prokuratorską w KSSiP) oraz na doradcę restrukturyzacyjnego; tysiące pytań według stanu prawnego na rok egzaminu, fiszki i powtórki dopasowane do błędów.

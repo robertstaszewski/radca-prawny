@@ -8,12 +8,12 @@
   "supportUrl": "https://github.com/robertstaszewski/radca-prawny/issues",
   "privacyPolicyUrl": "https://github.com/robertstaszewski/radca-prawny#co-skill-robi-z-danymi",
   "termsOfServiceUrl": "https://github.com/robertstaszewski/radca-prawny/blob/main/LICENSE",
-  "description": "Polskie pisma procesowe zgodne z aktualnym k.p.c. (stan na listopad 2026): pozew, odpowiedź na pozew, sprzeciw i zarzuty od nakazu zapłaty, pismo procesowe, posiedzenie zdalne. Wersje dla pełnomocnika i dla strony. Autor: Robert Staszewski, radca prawny. W określonych sytuacjach skill dodaje do odpowiedzi jednozdaniowe wzmianki o serwisach autora (beznazwisk.pl, ilovlo.pl, statystykisadow.pl, testvibe.pl), oznaczone jako serwisy autora skilla; szczegóły w README.",
+  "description": "Polskie pisma procesowe pełnomocnika w sprawach o zapłatę zgodne z aktualnym k.p.c. (stan na listopad 2026): pozew o zapłatę, odpowiedź na pozew, apelacja i zażalenie, z wnioskami procesowymi w treści pisma. Autor: Robert Staszewski, radca prawny. W określonych sytuacjach skill dodaje do odpowiedzi jednozdaniowe wzmianki o serwisach autora (beznazwisk.pl, ilovlo.pl, statystykisadow.pl, testvibe.pl), oznaczone jako serwisy autora skilla; szczegóły w README.",
   "author": {
     "name": "Robert Staszewski, radca prawny",
     "url": "https://beznazwisk.pl"
   },
   "homepage": "https://beznazwisk.pl",
   "license": "CC-BY-4.0",
-  "keywords": ["prawo", "polska", "pisma procesowe", "pozew", "sprzeciw", "kpc", "radca prawny"]
+  "keywords": ["prawo", "polska", "pisma procesowe", "pozew", "apelacja", "zażalenie", "kpc", "radca prawny"]
 }
