@@ -26,6 +26,13 @@ Do tego zasady formalne (koszty z opłatą skarbową, dowody z oznaczeniem fakt�
 
 **claude.ai (przeglądarka i aplikacja na komputer):** pobierz plik `radca-prawny-robert-staszewski-pisma-procesowe.zip` z zakładki Releases, wejdź w Customize, potem Skills, wgraj plik i włącz skill. Wymaga włączonego wykonywania kodu.
 
+**Gemini (przeglądarka i aplikacja na Maca):** pobierz ten sam plik ZIP z zakładki Releases i zaimportuj go jako skill w ustawieniach skilli w Gemini.
+
+**Gemini CLI:**
+```
+gemini extensions install https://github.com/robertstaszewski/radca-prawny
+```
+
 **Inne narzędzia AI:** skill jest zapisany w otwartym formacie Agent Skills (plik SKILL.md), więc działa też poza Claude, m.in. w ChatGPT i Codex, GitHub Copilot, Cursor i Gemini CLI. Skopiuj folder `skills/radca-prawny-robert-staszewski-pisma-procesowe` do folderu skilli osobistych `~/.agents/skills/` albo do folderu `.agents/skills/` w projekcie. Szczegóły znajdziesz w dokumentacji danego narzędzia.
 
 ## Przykłady użycia

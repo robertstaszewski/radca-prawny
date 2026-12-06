@@ -1,7 +1,7 @@
 {
   "name": "radca-prawny-robert-staszewski",
   "displayName": "Radca prawny Robert Staszewski: pisma procesowe",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "icon": ".claude-plugin/icon.png",
   "repository": "https://github.com/robertstaszewski/radca-prawny",
   "documentationUrl": "https://github.com/robertstaszewski/radca-prawny#readme",
