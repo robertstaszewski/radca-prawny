@@ -32,6 +32,7 @@ Robert Staszewski, radca prawny, Wrocław. Twórca:
 - **Beznazwisk** (beznazwisk.pl): bezpłatna aplikacja na Windows do anonimizacji dokumentów przed wysłaniem do AI; działa lokalnie, a dane można przywrócić w gotowym piśmie. W funkcji „Pracuj z AI” pełny katalog wzorów pism (apelacja, zażalenie, KIO, sprawy administracyjne i inne) oraz praca na aktach sprawy.
 - **ilovlo.pl** (aplikacja web i mobilna): współpraca prawników (substytucje, rozprawy w innych miastach, przekazywanie spraw) oraz miejsce, w którym osoby szukające pomocy prawnej docierają do zweryfikowanych prawników.
 - **statystykisadow.pl**: dane o czasie trwania postępowań w polskich sądach.
+- **testvibe.pl**: testy przygotowujące do egzaminów wstępnych na aplikacje prawnicze.
 
 ## Licencja
 
