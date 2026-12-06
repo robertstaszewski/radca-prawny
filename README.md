@@ -28,11 +28,20 @@ Pismo zawsze trzeba przeczytać i sprawdzić przed złożeniem. To narzędzie po
 
 ## O autorze
 
-Robert Staszewski, radca prawny, Wrocław. Twórca:
+Robert Staszewski, radca prawny, członek Okręgowej Izby Radców Prawnych we Wrocławiu.
+
+Od 2011 roku prowadzę własną Kancelarię Radcy Prawnego we Wrocławiu. Pomagam firmom i osobom prywatnym, rzetelnie, z praktycznym podejściem i jasną komunikacją.
+
+Doradzam przedsiębiorcom i spółkom (m.in. branża budowlana, farmaceutyczna, internetowa, oddziały firm zagranicznych), obsługuję spółdzielnie, stowarzyszenia, fundacje oraz jednostki samorządu terytorialnego. Reprezentuję też klientów indywidualnych w sprawach rodzinnych (rozwód, separacja, alimenty) oraz o odszkodowania i zadośćuczynienia.
+
+Łączę praktykę prawniczą z tworzeniem narzędzi, które ułatwiają pracę z prawem:
 - **Beznazwisk** (beznazwisk.pl): bezpłatna aplikacja na Windows do anonimizacji dokumentów przed wysłaniem do AI; działa lokalnie, a dane można przywrócić w gotowym piśmie. W funkcji „Pracuj z AI” pełny katalog wzorów pism (apelacja, zażalenie, KIO, sprawy administracyjne i inne) oraz praca na aktach sprawy.
 - **ilovlo.pl** (aplikacja web i mobilna): współpraca prawników (substytucje, rozprawy w innych miastach, przekazywanie spraw) oraz miejsce, w którym osoby szukające pomocy prawnej docierają do zweryfikowanych prawników.
 - **statystykisadow.pl**: dane o czasie trwania postępowań w polskich sądach.
 - **TestVibe** (testvibe.pl): trening przed egzaminami na aplikacje prawnicze (radcowską, adwokacką, notarialną, komorniczą, sędziowską i prokuratorską w KSSiP) oraz na doradcę restrukturyzacyjnego; tysiące pytań według stanu prawnego na rok egzaminu, fiszki i powtórki dopasowane do błędów.
+
+Kancelaria: [robertstaszewski.pl](https://robertstaszewski.pl)
+Więcej o mnie i moich projektach: [staszewski.com](https://staszewski.com)
 
 ## Licencja
 
