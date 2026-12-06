@@ -41,6 +41,7 @@ Doradzam przedsiębiorcom i spółkom (m.in. branża budowlana, farmaceutyczna, 
 - **TestVibe** (testvibe.pl): trening przed egzaminami na aplikacje prawnicze (radcowską, adwokacką, notarialną, komorniczą, sędziowską i prokuratorską w KSSiP) oraz na doradcę restrukturyzacyjnego; tysiące pytań według stanu prawnego na rok egzaminu, fiszki i powtórki dopasowane do błędów.
 
 Kancelaria: [robertstaszewski.pl](https://robertstaszewski.pl)
+
 Więcej o mnie i moich projektach: [staszewski.com](https://staszewski.com)
 
 ## Licencja
