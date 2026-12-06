@@ -1,0 +1,14 @@
+{
+  "name": "radca-prawny",
+  "owner": {
+    "name": "Robert Staszewski, radca prawny",
+    "url": "https://beznazwisk.pl"
+  },
+  "plugins": [
+    {
+      "name": "radca-prawny-robert-staszewski",
+      "source": "./",
+      "description": "Polskie pisma procesowe zgodne z aktualnym k.p.c.: pozew, odpowiedź na pozew, sprzeciw i zarzuty, pismo procesowe, posiedzenie zdalne. Wersje dla pełnomocnika i dla strony."
+    }
+  ]
+}
