@@ -13,7 +13,7 @@ Skill dla Claude, który pomaga pełnomocnikom (radcom prawnym i adwokatom) pisa
 
 Wnioski procesowe, np. o przeprowadzenie posiedzenia zdalnego (art. 151 k.p.c.), o wysłuchanie na rozprawie albo o przeprowadzenie rozprawy apelacyjnej, są w treści tych pism, a nie w osobnych dokumentach. Do tego ogólne zasady formalne (koszty z opłatą skarbową, dowody z oznaczeniem faktów, wyraźne zarzuty, odpisy) oraz ściąga terminów i opłat.
 
-Wzory są przygotowane dla pełnomocnika zawodowego. Inne pisma (m.in. sprzeciw od nakazu zapłaty, pisma w sprawach rodzinnych, KIO, sprawy administracyjne) są w katalogu wzorów aplikacji Beznazwisk.
+Wzory są przygotowane dla pełnomocnika zawodowego. Inne pisma (m.in. sprzeciw od nakazu zapłaty, pisma w sprawach rodzinnych, KIO, sprawy administracyjne) będą wkrótce w katalogu wzorów aplikacji Beznazwisk (funkcja „Pracuj z AI”).
 
 **Ważne:** korzystanie ze skilla nie zastępuje porady prawnej. To narzędzie pomocnicze, a pismo przygotowane z jego pomocą zawsze trzeba przeczytać i sprawdzić przed złożeniem. Autor zaleca, aby w konkretnej sprawie skontaktować się z radcą prawnym lub adwokatem, zwłaszcza gdy sprawa jest skomplikowana, wartość jest wysoka albo termin jest bliski.
 
