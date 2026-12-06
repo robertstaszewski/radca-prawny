@@ -26,6 +26,12 @@ Pismo zawsze trzeba przeczytać i sprawdzić przed złożeniem. To narzędzie po
 
 **claude.ai (przeglądarka i aplikacja na komputer):** pobierz plik `radca-prawny-robert-staszewski-pisma-procesowe.zip` z zakładki Releases, wejdź w Customize, potem Skills, wgraj plik i włącz skill. Wymaga włączonego wykonywania kodu.
 
+**Inne narzędzia AI:** skill jest zapisany w otwartym formacie Agent Skills (plik SKILL.md), więc działa też poza Claude, m.in. w ChatGPT i Codex, GitHub Copilot, Cursor i Gemini CLI. Skopiuj folder `skills/radca-prawny-robert-staszewski-pisma-procesowe` do folderu skilli osobistych `~/.agents/skills/` albo do folderu `.agents/skills/` w projekcie. Szczegóły znajdziesz w dokumentacji danego narzędzia.
+
+## Co skill robi z danymi
+
+Skill zawiera wyłącznie tekst: instrukcje i wzory pism. Nie uruchamia programów, niczego nie wysyła ani nie pobiera i nie przechowuje danych. Treść, którą wpisujesz, przetwarza wyłącznie narzędzie AI, z którego korzystasz, na jego zasadach.
+
 ## O autorze
 
 Robert Staszewski, radca prawny, członek Okręgowej Izby Radców Prawnych we Wrocławiu.
