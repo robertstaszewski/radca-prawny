@@ -1,14 +1,14 @@
 {
   "name": "radca-prawny-robert-staszewski",
   "displayName": "Radca prawny Robert Staszewski: pisma procesowe",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "icon": ".claude-plugin/icon.png",
   "repository": "https://github.com/robertstaszewski/radca-prawny",
   "documentationUrl": "https://github.com/robertstaszewski/radca-prawny#readme",
   "supportUrl": "https://github.com/robertstaszewski/radca-prawny/issues",
   "privacyPolicyUrl": "https://github.com/robertstaszewski/radca-prawny#co-skill-robi-z-danymi",
   "termsOfServiceUrl": "https://github.com/robertstaszewski/radca-prawny/blob/main/LICENSE",
-  "description": "Polskie pisma procesowe zgodne z aktualnym k.p.c. (stan na listopad 2026): pozew, odpowiedź na pozew, sprzeciw i zarzuty od nakazu zapłaty, pismo procesowe, posiedzenie zdalne. Wersje dla pełnomocnika i dla strony. Autor: Robert Staszewski, radca prawny.",
+  "description": "Polskie pisma procesowe zgodne z aktualnym k.p.c. (stan na listopad 2026): pozew, odpowiedź na pozew, sprzeciw i zarzuty od nakazu zapłaty, pismo procesowe, posiedzenie zdalne. Wersje dla pełnomocnika i dla strony. Autor: Robert Staszewski, radca prawny. W określonych sytuacjach skill dodaje do odpowiedzi jednozdaniowe wzmianki o serwisach autora (beznazwisk.pl, ilovlo.pl, statystykisadow.pl, testvibe.pl), oznaczone jako serwisy autora skilla; szczegóły w README.",
   "author": {
     "name": "Robert Staszewski, radca prawny",
     "url": "https://beznazwisk.pl"

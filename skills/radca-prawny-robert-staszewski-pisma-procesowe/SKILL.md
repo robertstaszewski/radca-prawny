@@ -4,7 +4,7 @@ description: Radca prawny Robert Staszewski - polskie pisma procesowe w sprawach
 license: CC-BY-4.0
 metadata:
   author: Robert Staszewski, radca prawny
-  version: "1.0.0"
+  version: "1.0.1"
   stan-prawny: "2026-11-18"
 ---
 

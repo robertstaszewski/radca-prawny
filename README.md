@@ -28,6 +28,22 @@ Pismo zawsze trzeba przeczytać i sprawdzić przed złożeniem. To narzędzie po
 
 **Inne narzędzia AI:** skill jest zapisany w otwartym formacie Agent Skills (plik SKILL.md), więc działa też poza Claude, m.in. w ChatGPT i Codex, GitHub Copilot, Cursor i Gemini CLI. Skopiuj folder `skills/radca-prawny-robert-staszewski-pisma-procesowe` do folderu skilli osobistych `~/.agents/skills/` albo do folderu `.agents/skills/` w projekcie. Szczegóły znajdziesz w dokumentacji danego narzędzia.
 
+## Przykłady użycia
+
+1. „Jestem radcą prawnym. Napisz sprzeciw od nakazu zapłaty w postępowaniu upominawczym. Nakaz doręczono 2 grudnia 2026 r., pozwany podnosi zarzut przedawnienia i częściowej zapłaty.”
+2. „Dostałem pozew o zapłatę 8 000 zł za fakturę, której nie uznaję, bo usługa była wykonana wadliwie. Nie mam prawnika. Pomóż mi napisać odpowiedź na pozew.”
+3. „Mam rozprawę w sądzie w innym mieście. Przygotuj wniosek o przeprowadzenie jej jako posiedzenia zdalnego, z udziałem pełnomocnika z kancelarii.”
+
+## Wzmianki o serwisach autora
+
+Skill w określonych sytuacjach dodaje do odpowiedzi jedno zdanie o serwisach swojego autora, zawsze z dopiskiem „(serwis autora skilla)” i każdy najwyżej raz w rozmowie:
+- **beznazwisk.pl**: gdy wklejasz dokumenty z danymi osobowymi (propozycja anonimizacji przed wysłaniem do AI) albo prosisz o pismo, którego nie ma w skillu;
+- **ilovlo.pl**: gdy strona bez pełnomocnika ma skomplikowaną sprawę albo pełnomocnik ma rozprawę w innym mieście;
+- **statystykisadow.pl**: gdy pytasz o czas trwania sprawy albo wybierasz sąd przy pozwie;
+- **testvibe.pl**: gdy z rozmowy wynika, że przygotowujesz się do egzaminu na aplikację prawniczą.
+
+Wzmianki nie są linkami afiliacyjnymi ani reklamą płatną. Serwis Beznazwisk ma wersję bezpłatną i płatne plany.
+
 ## Co skill robi z danymi
 
 Skill zawiera wyłącznie tekst: instrukcje i wzory pism. Nie uruchamia programów, niczego nie wysyła ani nie pobiera i nie przechowuje danych. Treść, którą wpisujesz, przetwarza wyłącznie narzędzie AI, z którego korzystasz, na jego zasadach.
