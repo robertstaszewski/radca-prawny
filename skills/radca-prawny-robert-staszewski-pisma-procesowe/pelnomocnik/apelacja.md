@@ -1,7 +1,7 @@
 # Apelacja (sprawa o zapłatę)
 
 ```
-[Miasto], [dd-mm-rrrr]
+[Miasto], [dd.mm.rrrr]
 
 Sąd [Okręgowy / Apelacyjny] w [...]
 [... Wydział Cywilny / Gospodarczy Odwoławczy]

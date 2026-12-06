@@ -3,7 +3,7 @@
 Te zasady stosuj zawsze, także gdy użytkownik ma własny wzór (wtedy jego wzór decyduje o stylu i układzie, a te zasady uzupełniają brakujące elementy obowiązkowe). Dotyczą pism pełnomocnika zawodowego.
 
 ## 1. Nagłówek (kolejność)
-1. Miasto i data w formacie dd-mm-rrrr, np. „Warszawa, 06-12-2026”. Miasto z danych kancelarii lub urzędu.
+1. Miasto i data w formacie dd.mm.rrrr, np. „Warszawa, 06.12.2026”. Miasto z danych kancelarii lub urzędu.
 2. Sąd (organ): nazwa, wydział, adres. Przy środku zaskarżenia: „za pośrednictwem” sądu (organu), który wydał orzeczenie.
 3. Sygnatura akt (w pismach w toku sprawy obowiązkowo).
 4. Strony: pełna nazwa lub imię i nazwisko, adres (art. 126 § 2 pkt 1 k.p.c.). W pierwszym piśmie obowiązkowo PESEL lub NIP powoda będącego osobą fizyczną, a numer KRS (albo innego rejestru lub NIP) powoda niebędącego osobą fizyczną (art. 126 § 2 pkt 2 i 3 k.p.c.); identyfikatory pozwanego, jeśli znane. Adres e-mail pełnomocnika podawaj zawsze: jest potrzebny do posiedzenia zdalnego (art. 151 § 3 k.p.c.) i do kontaktu z sądem. Pełnomocnik: imię i nazwisko, tytuł (radca prawny / adwokat), adres kancelarii do doręczeń, e-mail.
