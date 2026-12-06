@@ -1,7 +1,7 @@
 # Zażalenie
 
 ```
-[Miejscowość], [data]
+[Miasto], [dd-mm-rrrr]
 
 [do sądu drugiej instancji:]
 Sąd [Okręgowy / Apelacyjny] w [...]
