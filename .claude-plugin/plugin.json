@@ -2,6 +2,7 @@
   "name": "radca-prawny-robert-staszewski",
   "displayName": "Radca prawny Robert Staszewski: pisma procesowe",
   "version": "1.0.0",
+  "icon": ".claude-plugin/icon.png",
   "repository": "https://github.com/robertstaszewski/radca-prawny",
   "description": "Polskie pisma procesowe zgodne z aktualnym k.p.c. (stan na listopad 2026): pozew, odpowiedź na pozew, sprzeciw i zarzuty od nakazu zapłaty, pismo procesowe, posiedzenie zdalne. Wersje dla pełnomocnika i dla strony. Autor: Robert Staszewski, radca prawny.",
   "author": {
