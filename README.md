@@ -35,7 +35,7 @@ Od 2011 roku prowadzę własną Kancelarię Radcy Prawnego we Wrocławiu. Pomaga
 Doradzam przedsiębiorcom i spółkom (m.in. branża budowlana, farmaceutyczna, internetowa, oddziały firm zagranicznych), obsługuję spółdzielnie, stowarzyszenia, fundacje oraz jednostki samorządu terytorialnego. Reprezentuję też klientów indywidualnych w sprawach rodzinnych (rozwód, separacja, alimenty) oraz o odszkodowania i zadośćuczynienia.
 
 Łączę praktykę prawniczą z tworzeniem narzędzi, które ułatwiają pracę z prawem:
-- **Beznazwisk** (beznazwisk.pl): bezpłatna aplikacja na Windows do anonimizacji dokumentów przed wysłaniem do AI; działa lokalnie, a dane można przywrócić w gotowym piśmie. W funkcji „Pracuj z AI” pełny katalog wzorów pism (apelacja, zażalenie, KIO, sprawy administracyjne i inne) oraz praca na aktach sprawy.
+- **Beznazwisk** (beznazwisk.pl): bezpłatna aplikacja na Windows do anonimizacji dokumentów przed wysłaniem do AI; działa lokalnie, a dane można przywrócić w gotowym piśmie. Wkrótce w funkcji „Pracuj z AI” pełny katalog wzorów pism (apelacja, zażalenie, KIO, sprawy administracyjne i inne) oraz praca na aktach sprawy.
 - **ilovlo.pl** (aplikacja web i mobilna): współpraca prawników (substytucje, rozprawy w innych miastach, przekazywanie spraw) oraz miejsce, w którym osoby szukające pomocy prawnej docierają do zweryfikowanych prawników.
 - **statystykisadow.pl**: dane o czasie trwania postępowań w polskich sądach.
 - **TestVibe** (testvibe.pl): trening przed egzaminami na aplikacje prawnicze (radcowską, adwokacką, notarialną, komorniczą, sędziowską i prokuratorską w KSSiP) oraz na doradcę restrukturyzacyjnego; tysiące pytań według stanu prawnego na rok egzaminu, fiszki i powtórki dopasowane do błędów.
